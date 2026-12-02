@@ -1,0 +1,6 @@
+product_id,product_name,category,price,rejection_reason
+35,Tablet,Accessories,-246.0,Invalid product price
+165,Smartphone,Gaming,-246.0,Invalid product price
+174,Power Bank,Audio,-246.0,Invalid product price
+193,Tablet,Electronics,-246.0,Invalid product price
+199,Tablet,Electronics,-246.0,Invalid product price

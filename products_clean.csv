@@ -1,0 +1,196 @@
+product_id,product_name,category,price
+1,Laptop,Computers,93747.4
+2,Headphones,Audio,91486.91
+3,Microphone,Unknown,39964.89
+4,Smartwatch,Gaming,32500.69
+5,USB Cable,Audio,46891.92
+6,Speaker,Accessories,26525.38
+7,Gaming Keyboard,Audio,46867.4
+8,Gaming Mouse,Accessories,91475.88
+9,Speaker,Accessories,41686.05
+10,Graphics Tablet,Computers,74254.61
+11,Laptop,Accessories,55554.5
+12,Graphics Tablet,Gaming,72141.19
+13,USB Cable,Computers,20021.08
+14,Smartwatch,Audio,57194.06
+15,Smartwatch,Audio,55288.93
+16,Webcam,Accessories,76454.38
+17,Gaming Mouse,Audio,46352.49
+18,Speaker,Unknown,14425.87
+19,Router,Audio,18812.75
+20,Router,Electronics,52632.47
+21,Tablet,Electronics,76551.71
+22,External SSD,Computers,84333.2
+23,Smartwatch,Electronics,70863.37
+24,Laptop,Computers,50820.43
+25,Speaker,Electronics,61974.61
+26,Microphone,Audio,66098.79
+27,Laptop,Electronics,53455.14
+28,External SSD,Electronics,2164.25
+29,Power Bank,Gaming,97759.2
+30,Laptop,Gaming,81409.14
+31,External SSD,Computers,11148.13
+32,Headphones,Gaming,15315.3
+33,Monitor,Gaming,52882.37
+34,Speaker,Accessories,79596.17
+36,Hard Drive,Gaming,24699.19
+37,Smartwatch,Accessories,68562.14
+38,Tablet,Electronics,9803.3
+39,Printer,Audio,55493.79
+40,Smartphone,Electronics,70433.09
+41,Tablet,Audio,84610.31
+42,Webcam,Gaming,97744.26
+43,Headphones,Gaming,91955.65
+44,Smartwatch,Computers,90176.66
+45,Graphics Tablet,Audio,27473.96
+46,Tablet,Accessories,89981.51
+47,Graphics Tablet,Electronics,18345.77
+48,Webcam,Electronics,96166.18
+49,Graphics Tablet,Computers,75349.32
+50,Printer,Electronics,30278.05
+51,Graphics Tablet,Computers,56886.24
+52,Printer,Gaming,33507.12
+53,Keyboard,Electronics,50328.89
+54,Speaker,Electronics,10219.74
+55,Smartwatch,Electronics,34388.98
+56,Microphone,Gaming,39971.95
+57,Webcam,Electronics,63595.23
+58,Hard Drive,Audio,23199.77
+59,Router,Audio,43468.87
+60,Graphics Tablet,Audio,9026.56
+61,Microphone,Accessories,79906.49
+62,Tablet,Electronics,27163.22
+63,Printer,Computers,74095.7
+64,Webcam,Accessories,11101.82
+65,Laptop,Accessories,44751.22
+66,Power Bank,Electronics,13684.45
+67,Mouse,Audio,45159.95
+68,Router,Gaming,41100.4
+69,Laptop,Electronics,35714.47
+70,Tablet,Gaming,60005.36
+71,Webcam,Audio,1727.89
+72,External SSD,Audio,78027.33
+73,Router,Computers,57410.06
+74,Mouse,Audio,17365.42
+75,Power Bank,Accessories,27206.48
+76,Keyboard,Electronics,17137.14
+77,Power Bank,Audio,30325.35
+78,Tablet,Accessories,25544.12
+79,Smartwatch,Audio,59583.74
+80,Monitor,Audio,11143.75
+81,USB Cable,Electronics,94907.93
+82,Webcam,Gaming,38299.05
+83,Webcam,Audio,33806.25
+84,Microphone,Computers,30393.31
+85,Microphone,Computers,48161.47
+86,Mouse,Audio,96888.16
+87,USB Cable,Audio,96792.43
+88,Smartwatch,Accessories,37917.5
+89,Printer,Accessories,11831.84
+90,Graphics Tablet,Computers,59426.59
+91,Router,Computers,68330.41
+92,Router,Electronics,95323.96
+93,Hard Drive,Computers,44126.27
+94,USB Cable,Electronics,81987.07
+95,External SSD,Audio,14348.32
+96,USB Cable,Computers,25641.83
+97,Keyboard,Audio,79013.14
+98,Tablet,Audio,99074.71
+99,Gaming Mouse,Gaming,40380.11
+100,Gaming Keyboard,Audio,54592.7
+101,Speaker,Gaming,59585.08
+102,Tablet,Electronics,77010.93
+103,Speaker,Computers,64876.48
+104,Smartphone,Gaming,98369.02
+105,Printer,Accessories,96588.82
+106,External SSD,Electronics,1549.5
+107,Power Bank,Computers,51312.29
+108,Gaming Keyboard,Gaming,58261.57
+109,Graphics Tablet,Computers,44854.97
+110,Printer,Audio,77348.05
+111,Graphics Tablet,Gaming,15499.12
+112,Laptop,Audio,10902.66
+113,External SSD,Electronics,12048.9
+114,Keyboard,Accessories,31533.09
+115,Hard Drive,Computers,52350.93
+116,Speaker,Audio,10213.49
+117,Hard Drive,Accessories,7183.85
+118,Smartphone,Electronics,2747.22
+119,Webcam,Electronics,67875.36
+120,Mouse,Computers,51841.39
+121,Router,Computers,33433.47
+122,External SSD,Audio,23569.63
+123,Printer,Computers,19045.5
+124,External SSD,Audio,3404.63
+125,Microphone,Computers,45232.71
+126,External SSD,Audio,942.78
+127,Monitor,Computers,28195.31
+128,Tablet,Gaming,10624.33
+129,Router,Computers,36896.41
+130,Monitor,Audio,11838.52
+131,Gaming Mouse,Gaming,96608.68
+132,Webcam,Gaming,39169.61
+133,Printer,Gaming,11866.09
+134,Speaker,Audio,61927.59
+135,USB Cable,Gaming,59221.75
+136,Keyboard,Unknown,12227.23
+137,USB Cable,Electronics,18712.93
+138,Keyboard,Gaming,39152.1
+139,Microphone,Computers,57693.2
+140,External SSD,Computers,48923.69
+141,Router,Computers,55713.8
+142,Gaming Mouse,Accessories,14459.51
+143,Webcam,Audio,62131.29
+144,Speaker,Electronics,48718.59
+145,Monitor,Unknown,96400.99
+146,Gaming Keyboard,Audio,41208.87
+147,Gaming Mouse,Audio,71159.17
+148,Hard Drive,Audio,17141.72
+149,Graphics Tablet,Electronics,79690.15
+150,Smartwatch,Accessories,3753.16
+151,Smartwatch,Gaming,29222.7
+152,Hard Drive,Gaming,74380.57
+153,Gaming Mouse,Gaming,51325.2
+154,Graphics Tablet,Electronics,27154.95
+155,Router,Accessories,54433.32
+156,Smartphone,Audio,54862.15
+157,External SSD,Unknown,73730.88
+158,Smartwatch,Accessories,87543.58
+159,Smartphone,Audio,26650.11
+160,Tablet,Audio,86596.4
+161,Headphones,Computers,21382.88
+162,Graphics Tablet,Accessories,86174.35
+163,Microphone,Audio,17015.17
+164,Keyboard,Computers,81446.22
+166,Power Bank,Gaming,54107.47
+167,Webcam,Accessories,29288.66
+168,Power Bank,Gaming,98556.09
+169,Headphones,Computers,96295.81
+170,External SSD,Electronics,99252.38
+171,Keyboard,Computers,25342.89
+172,Webcam,Computers,76266.62
+173,Printer,Audio,14646.08
+175,Tablet,Electronics,40583.65
+176,Power Bank,Accessories,45742.22
+177,Gaming Mouse,Accessories,58404.58
+178,Tablet,Audio,63666.63
+179,Speaker,Electronics,79669.95
+180,Printer,Computers,96828.79
+181,Monitor,Audio,27219.42
+182,USB Cable,Accessories,54957.4
+183,Keyboard,Gaming,85316.05
+184,Webcam,Electronics,5071.32
+185,Hard Drive,Electronics,12861.6
+186,Mouse,Audio,45923.55
+187,External SSD,Computers,99571.56
+188,Keyboard,Accessories,16318.26
+189,Power Bank,Electronics,65631.5
+190,Power Bank,Electronics,37498.45
+191,Mouse,Electronics,39935.99
+192,USB Cable,Computers,43208.48
+194,Gaming Mouse,Electronics,13703.63
+195,Smartwatch,Gaming,68158.28
+196,Laptop,Electronics,69711.91
+197,Headphones,Audio,69556.08
+198,Gaming Mouse,Electronics,23280.21
+200,Speaker,Accessories,14144.36
