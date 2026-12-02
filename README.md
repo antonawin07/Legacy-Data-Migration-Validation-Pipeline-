@@ -2,7 +2,7 @@
 
 An end-to-end data migration pipeline built with **Python, Pandas, SQL and MySQL** to simulate the migration of legacy CSV data into a relational database.
 
-The project focuses on **data profiling, data quality checks, cleaning, rejected-record handling, automated migration and source-to-target validation**.
+The project focuses on data profiling, data quality checks, cleaning, rejected record handling, automated migration and source-to-target validation.
 
 ---
 
@@ -17,7 +17,7 @@ Legacy systems often contain data-quality issues such as:
 - Invalid customer references
 - Invalid product references
 
-This project simulates a real-world migration workflow where raw legacy data is first analyzed and cleaned before being migrated into a structured MySQL database.
+This project simulates a real world migration workflow where raw legacy data is first analyzed and cleaned before being migrated into a structured MySQL database.
 
 The complete process is automated using Python.
 
