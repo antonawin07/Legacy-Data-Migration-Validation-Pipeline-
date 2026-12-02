@@ -1,12 +1,10 @@
-# SQL Data Migration & Validation Pipeline
+SQL Data Migration & Validation Pipeline
 
 An end-to-end data migration pipeline built with **Python, Pandas, SQL and MySQL** to simulate the migration of legacy CSV data into a relational database.
 
 The project focuses on data profiling, data quality checks, cleaning, rejected record handling, automated migration and source-to-target validation.
 
----
-
-## Project Overview
+Project Overview
 
 Legacy systems often contain data-quality issues such as:
 
